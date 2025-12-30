@@ -1,0 +1,559 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Administrador",
+      "login": "admin",
+      "senha": "123",
+      "email": "admin@teste.com",
+      "favoritos": [
+        "1",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "0a2d1353-4172-4030-9cae-7461265de1f8",
+      "nome": "Eduardo Henrick Souza Lopes",
+      "login": "Lopes",
+      "senha": "919498",
+      "email": "eduardo.henrick@sga.pucminas.br",
+      "favoritos": [
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "9f0f1812-15a4-4953-a935-a17089e960dd",
+      "nome": "Eduardo Henrick Souza Lopes",
+      "login": "Edu",
+      "senha": "123456",
+      "email": "eduardo@gmail.com",
+      "favoritos": []
+    }
+  ],
+  "artistas": [
+    {
+      "id": "1",
+      "nome": "The Living Tombstone",
+      "imagem": "https://tse1.mm.bing.net/th/id/OIP.mloICieP_es4r2_1IAJ_EAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Artista conhecido por músicas eletrônicas e trilhas sonoras de jogos, com um estilo único e criativo.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Focado em músicas instrumentais e vocais para jogos e animações, com temas sombrios e energéticos.",
+      "musicas": [
+        {
+          "titulo": "Five Nights at Freddy's 1 Song",
+          "ImagemMusic": "https://th.bing.com/th/id/R.6af8148137c33483fd42474d03906947?rik=r5IflIykKmP80Q&pid=ImgRaw&r=0",
+          "link": "https://open.spotify.com/intl-pt/track/2ItNKt19iqefEe590Z9GeE?si=98fce0255fa842ef",
+          "ano": 2015,
+          "genero": "Eletrônica",
+          "popularidade": 95
+        },
+        {
+          "titulo": "My Ordinary Life",
+          "ImagemMusic": "https://images.genius.com/54fa70e9c0a41d9531f5da6c0755fefc.1000x1000x1.png",
+          "link": "https://open.spotify.com/intl-pt/track/3FdopY118eIYv5COjji7Sa?si=89e6431469d445cd",
+          "ano": 2017,
+          "genero": "Eletrônica",
+          "popularidade": 90
+        },
+        {
+          "titulo": "Discord",
+          "ImagemMusic": "https://tse1.mm.bing.net/th/id/OIP.FHsCPS4uUSUeSmFSEEGj1gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/611nlMA40SKg9gQ4pTVXT3?si=41a64f95cc374359",
+          "ano": 2018,
+          "genero": "Eletrônica",
+          "popularidade": 85
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "nome": "BigXthaPlug",
+      "imagem": "https://tse3.mm.bing.net/th/id/OIP.f7eLK0q0qkuAEZRTAly6-wHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Rapper texano emergente, conhecido por seu estilo autêntico e letras sobre vida cotidiana.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Músicas trap e hip-hop focadas em experiências pessoais, sucesso e desafios da vida urbana.",
+      "musicas": [
+        {
+          "titulo": "Whip It",
+          "ImagemMusic": "https://i1.sndcdn.com/artworks-v2eUWN0O2rtp-0-t500x500.png",
+          "link": "https://open.spotify.com/intl-pt/track/1YA4Jn5uE82zSUUW17hnsP?si=3f4e206596ea4bdd",
+          "ano": 2022,
+          "genero": "Hip-Hop",
+          "popularidade": 87
+        },
+        {
+          "titulo": "Mmhmm",
+          "ImagemMusic": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/24/2f/5c242fec-8d28-11d1-cf90-624b485bae7b/197985136586_Yfvsb4R.jpg/1200x1200bf-60.jpg",
+          "link": "https://open.spotify.com/intl-pt/track/4QTlxavdQGUVitxAvQqqkU?si=ea57012017184659",
+          "ano": 2023,
+          "genero": "Hip-Hop",
+          "popularidade": 89
+        },
+        {
+          "titulo": "Back On My BS",
+          "ImagemMusic": "https://i.scdn.co/image/ab67616d0000b2739afbbc313ea008b68cc5f40d",
+          "link": "https://open.spotify.com/intl-pt/track/7hrFCoyWwKep7qp1lP4oga?si=9ce032eef1af4e8f",
+          "ano": 2021,
+          "genero": "Hip-Hop",
+          "popularidade": 85
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "nome": "Doja Cat",
+      "imagem": "https://tse2.mm.bing.net/th/id/OIP.QzkUxuofEgf8rdDmOyNRFAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Cantora e rapper pop, conhecida por hits virais e estilo versátil que mistura gêneros.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Músicas pop e rap com temas de empoderamento feminino, diversão e cultura pop.",
+      "musicas": [
+        {
+          "titulo": "Paint The Town Red",
+          "ImagemMusic": "https://thatgrapejuice.net/wp-content/uploads/2023/08/doja-cat-paint-town-red-video-thatgrapejuice-2023.jpg",
+          "link": "https://open.spotify.com/intl-pt/track/56y1jOTK0XSvJzVv9vHQBK?si=15ac182063454cdd",
+          "ano": 2021,
+          "genero": "Pop/Rap",
+          "popularidade": 96
+        },
+        {
+          "titulo": "Vegas",
+          "ImagemMusic": "https://is5-ssl.mzstatic.com/image/thumb/Music122/v4/eb/17/f2/eb17f226-831a-b913-0435-748346326f10/196589096296.jpg/1200x1200bf-60.jpg",
+          "link": "https://open.spotify.com/intl-pt/track/0hquQWY3xvYqN4qtiquniF?si=de6f90c4e7a143d6",
+          "ano": 2023,
+          "genero": "Pop/Rap",
+          "popularidade": 94
+        },
+        {
+          "titulo": "Need to know",
+          "ImagemMusic": "https://tse2.mm.bing.net/th/id/OIP.usPX98uI0sJq2pztwd1A0wHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/3Vi5XqYrmQgOYBajMWSvCi?si=6e3df34c3c504374",
+          "ano": 2021,
+          "genero": "Pop/Rap",
+          "popularidade": 91
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "nome": "Dua Lipa",
+      "imagem": "https://tse3.mm.bing.net/th/id/OIP.qnYZgv3gtCWGww44W9f6CAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Cantora pop britânica-albanesa, conhecida por sua voz poderosa e hits globais.",
+      "paisOrigem": "Reino Unido",
+      "conteudo": "Músicas pop dançantes com temas de amor, independência e empoderamento.",
+      "musicas": [
+        {
+          "titulo": "Levitating",
+          "ImagemMusic": "https://th.bing.com/th/id/OIP.Vz7HTFB7qCVmoMyvR_wslAHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/5nujrmhLynf4yMoMtj8AQF?si=967a08a581854a2f",
+          "ano": 2020,
+          "genero": "Pop",
+          "popularidade": 97
+        },
+        {
+          "titulo": "Don't Start Now",
+          "ImagemMusic": "https://th.bing.com/th/id/R.35feea7afe69f3cc2ef1f74b37ac92de?rik=D%2fTF06uxA9FhvA&pid=ImgRaw&r=0",
+          "link": "https://open.spotify.com/intl-pt/track/3PfIrDoz19wz7qK7tYeu62?si=fb5fc8df93824996",
+          "ano": 2019,
+          "genero": "Pop",
+          "popularidade": 95
+        },
+        {
+          "titulo": "No Lie",
+          "ImagemMusic": "https://th.bing.com/th/id/R.9aa49c1d6c3a3fa1d7d3ede404588a0c?rik=t%2bIsb8giPIDc5A&riu=http%3a%2f%2fcdn01.cdn.justjared.com%2fwp-content%2fuploads%2fheadlines%2f2017%2f01%2fpaul-dua-lipa.jpg&ehk=C0U31M%2fk8t7j6f2Uoqxu6gck2PVy1oxV5kG8Fft5RBQ%3d&risl=&pid=ImgRaw&r=0",
+          "link": "https://open.spotify.com/intl-pt/track/48QmG1dfvMuYLxMPt7KSRA?si=1e7ce9d352854cb7",
+          "ano": 2016,
+          "genero": "Pop",
+          "popularidade": 90
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "nome": "Tate McRae",
+      "imagem": "https://tse1.explicit.bing.net/th/id/OIP.m-QwTn66mhCCjpnEokF_FwHaEz?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Cantora e compositora canadense, conhecida por músicas pop sobre relacionamentos e crescimento pessoal.",
+      "paisOrigem": "Canadá",
+      "conteudo": "Músicas pop com letras introspectivas sobre amor, inseguranças e autodescoberta.",
+      "musicas": [
+        {
+          "titulo": "Greedy",
+          "ImagemMusic": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/07/92/23079247-25be-3098-ef53-78e7d0fe7406/196871341653.jpg/1200x1200bf-60.jpg",
+          "link": "https://open.spotify.com/intl-pt/track/3rUGC1vUpkDG9CZFHMur1t?si=032336179b9f4e14",
+          "ano": 2023,
+          "genero": "Pop",
+          "popularidade": 93
+        },
+        {
+          "titulo": "Sports Car",
+          "ImagemMusic": "https://tse3.mm.bing.net/th/id/OIP.45hhkLnTYFOKI3KlolY88QHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/2zOmS55knKWSgScYPTNmGQ?si=af3d9f2fa6a94408",
+          "ano": 2023,
+          "genero": "Pop",
+          "popularidade": 88
+        },
+        {
+          "titulo": "Just Keep Watching",
+          "ImagemMusic": "https://images.genius.com/5e0417af7b3a57bc79d3a45d62638684.1000x1000x1.png",
+          "link": "https://open.spotify.com/intl-pt/track/2yWlGEgEfPot0lv3OAjuG3?si=7fcd6ccab499448e",
+          "ano": 2022,
+          "genero": "Pop",
+          "popularidade": 86
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "nome": "Blu Cantrell",
+      "imagem": "https://tse1.mm.bing.net/th/id/OIP.rU30k8DQYrUxDb0iAUh_uQAAAA?w=252&h=377&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Cantora de R&B americana, conhecida por hits dos anos 2000 e colaborações musicais.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Músicas R&B com temas românticos, empoderamento e experiências pessoais.",
+      "musicas": [
+        {
+          "titulo": "Hit 'Em Up Style (Oops!)",
+          "ImagemMusic": "https://tse1.mm.bing.net/th/id/OIP.t3_uvC5g9X4HypFzGHXK-gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/4zYTZvtcww7OWKie7fxA9E?si=6fa026df43e54d93",
+          "ano": 2001,
+          "genero": "R&B",
+          "popularidade": 89
+        },
+        {
+          "titulo": "Make Me Wanna Scream",
+          "ImagemMusic": "https://i.discogs.com/aDP1tbmtU_B3mXkRh0rN1Wyk781q6LQpn4Byb7ONOfY/rs:fit/g:sm/q:90/h:453/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDg1/OTQtMTM0Njc3MTY1/NS0xMTUyLmpwZWc.jpeg",
+          "link": "https://open.spotify.com/intl-pt/track/03RNk3jtO2WnfjPYNHDk1o?si=b5eb687a3320400e",
+          "ano": 2003,
+          "genero": "R&B",
+          "popularidade": 85
+        },
+        {
+          "titulo": "Breathe",
+          "ImagemMusic": "https://tse4.mm.bing.net/th/id/OIP.sF8ibhw5QqLL5081NRFoyQHaHg?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/1BPybPVkDfUjFDvqG04l58?si=12636e40ecb54db9",
+          "ano": 2002,
+          "genero": "R&B",
+          "popularidade": 87
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "nome": "Kenya Grace",
+      "imagem": "https://th.bing.com/th/id/OIP._z_uEBLGvbmRS6gwnqDYNAHaE5?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Cantora pop emergente, conhecida por sua voz única e músicas cativantes.",
+      "paisOrigem": "Reino Unido",
+      "conteudo": "Músicas pop com temas de amor, nostalgia e conexões emocionais.",
+      "musicas": [
+        {
+          "titulo": "Strangers",
+          "ImagemMusic": "https://hypeddit-gates-prod.s3.amazonaws.com/wpmsj2_coverartmanual",
+          "link": "https://open.spotify.com/intl-pt/track/5mjYQaktjmjcMKcUIcqz4s?si=b2cfde7077924db0",
+          "ano": 2023,
+          "genero": "Pop",
+          "popularidade": 92
+        },
+        {
+          "titulo": "Only In My Mind",
+          "ImagemMusic": "https://tse4.mm.bing.net/th/id/OIP.YxnZR0iKGspme6yIEJsOvwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/6ZmZYirBGRw0iNBp1w0ZTi?si=2cddedc6bfa74e3f",
+          "ano": 2024,
+          "genero": "Pop",
+          "popularidade": 88
+        },
+        {
+          "titulo": "Meteor",
+          "ImagemMusic": "https://tse4.mm.bing.net/th/id/OIP.UUaxre63h9bU-7e_ey0DQwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/2msR2VBDb8oWfkhdLuv6W0?si=13a00286356043ad",
+          "ano": 2023,
+          "genero": "Pop",
+          "popularidade": 86
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "nome": "Kendrick Lamar",
+      "imagem": "https://vignette.wikia.nocookie.net/hiphopdatabase/images/8/8c/KendrickLamarInfobox.jpg/revision/latest?cb=20180907002203",
+      "descricao": "Rapper americano aclamado, conhecido por suas letras profundas e impacto cultural.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Músicas hip-hop com temas sociais, política, identidade e crítica cultural.",
+      "musicas": [
+        {
+          "titulo": "HUMBLE.",
+          "ImagemMusic": "https://tse3.mm.bing.net/th/id/OIP.StH-_Wmfjz_0_GakCbH9oAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3.",
+          "link": "https://open.spotify.com/intl-pt/track/7KXjTSCq5nL1LoYtL7XAwS?si=8971bd5df63b4cf3",
+          "ano": 2017,
+          "genero": "Hip-Hop",
+          "popularidade": 99
+        },
+        {
+          "titulo": "Not Like Us",
+          "ImagemMusic": "https://tse1.mm.bing.net/th/id/OIP.q0Sno0Uf1igYAoo2IsE2UAHaFE?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/6AI3ezQ4o3HUoP6Dhudph3?si=fa180119fcbc4338",
+          "ano": 2024,
+          "genero": "Hip-Hop",
+          "popularidade": 97
+        },
+        {
+          "titulo": "Squabble Up",
+          "ImagemMusic": "https://tse1.mm.bing.net/th/id/OIP.OuGA4sn29ccgteFj1JfYawHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/0nj9Bq5sHDiTxSHunhgkFb?si=1be2900816c3409c",
+          "ano": 2024,
+          "genero": "Hip-Hop",
+          "popularidade": 95
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "nome": "Michael Jackson",
+      "imagem": "https://tse4.mm.bing.net/th/id/OIP.uuK-1tjf-O29GXM59JBiswHaLK?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "O Rei do Pop, ícone global da música, conhecido por sua dança e inovação.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Músicas pop e R&B com temas de amor, dança e mensagens positivas.",
+      "musicas": [
+        {
+          "titulo": "Chicago",
+          "ImagemMusic": "https://tse4.mm.bing.net/th/id/OIP.uKVJ8xZcHUcdKImTdAhrKwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/5BKKy9fIJL5uM9fz1SnqyP?si=2bc1c86c82a74e03",
+          "ano": 2014,
+          "genero": "Pop",
+          "popularidade": 94
+        },
+        {
+          "titulo": "Remember The Time",
+          "ImagemMusic": "https://tse4.mm.bing.net/th/id/OIP.huBzlPMQF0tVOwGCIm66hAHaJz?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/4jnFqNWeJCeCRHc4HCdxfd?si=c6e51fbf3f814235",
+          "ano": 1991,
+          "genero": "Pop",
+          "popularidade": 96
+        },
+        {
+          "titulo": "Billie Jean",
+          "ImagemMusic": "https://m.media-amazon.com/images/M/MV5BN2Q1OTcxYzktMWY3Yi00Y2ZjLTk0OWEtOGIxNWMyNzcxOTU2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+          "link": "https://open.spotify.com/intl-pt/track/7J1uxwnxfQLu4APicE5Rnj?si=7ac3a57d36b24ce4",
+          "ano": 1982,
+          "genero": "Pop",
+          "popularidade": 100
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "nome": "Sean Paul",
+      "imagem": "https://tse1.mm.bing.net/th/id/OIP.zdBoN_IlRcycOC_1voD6FwHaKt?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Cantor de reggae e dancehall jamaicano, conhecido por hits globais e energia contagiante.",
+      "paisOrigem": "Jamaica",
+      "conteudo": "Músicas reggae e dancehall com temas de festa, amor e cultura caribenha.",
+      "musicas": [
+        {
+          "titulo": "Temperature",
+          "ImagemMusic": "https://i.scdn.co/image/ab67616d0000b27369ba684e533706bafe248ef3",
+          "link": "https://open.spotify.com/intl-pt/track/0k2GOhqsrxDTAbFFSdNJjT?si=c0c702fd6b27495f",
+          "ano": 2005,
+          "genero": "Reggae/Dancehall",
+          "popularidade": 93
+        },
+        {
+          "titulo": "Get Busy",
+          "ImagemMusic": "https://tse3.mm.bing.net/th/id/OIP.MkNocIgWWxUE3YQ5cj0Z2gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/6bK9BH9Ts8Gj5JFvnQkzak?si=36cead9cc3a54022",
+          "ano": 2002,
+          "genero": "Reggae/Dancehall",
+          "popularidade": 95
+        },
+        {
+          "titulo": "No Lie (feat. Dua Lipa)",
+          "ImagemMusic": "https://th.bing.com/th/id/R.b72be7a6bd538e428d958bba51f14269?rik=yLbSC%2bew61JjgQ&pid=ImgRaw&r=0",
+          "link": "https://open.spotify.com/intl-pt/track/48QmG1dfvMuYLxMPt7KSRA?si=1e7ce9d352854cb7",
+          "ano": 2016,
+          "genero": "Reggae/Dancehall",
+          "popularidade": 91
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "nome": "Tommy Richman",
+      "imagem": "https://tse4.mm.bing.net/th/id/OIP.21vbHlyhD9AJaETfJwBHHAHaE5?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Rapper emergente, conhecido por seu estilo único e letras introspectivas.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Músicas hip-hop com temas de sucesso, relacionamentos e vida cotidiana.",
+      "musicas": [
+        {
+          "titulo": "MILLION DOLLAR BABY",
+          "ImagemMusic": "https://th.bing.com/th/id/OIP.UeXpOw8qzTH1GSc--AZ9OAHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/5AJ9hqTS2wcFQCELCFRO7A?si=515b9b65bbda4bb0",
+          "ano": 2024,
+          "genero": "Hip-Hop",
+          "popularidade": 90
+        },
+        {
+          "titulo": "Upset",
+          "ImagemMusic": "https://tse4.mm.bing.net/th/id/OIP.jSi3Uam-GBjSb-DLZBXUpQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/5iwUwADk4uQUvgMF6PlTRl?si=544dd99ec472487d",
+          "ano": 2023,
+          "genero": "Hip-Hop",
+          "popularidade": 87
+        },
+        {
+          "titulo": "Devil Is A Lie",
+          "ImagemMusic": "https://images.genius.com/8101f4e06c6170dc80524d56fa479d67.1000x1000x1.png",
+          "link": "https://open.spotify.com/intl-pt/track/6jlG8gBPNAgBgoivw2Ig09?si=20792dc0dc11457a",
+          "ano": 2024,
+          "genero": "Hip-Hop",
+          "popularidade": 85
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "nome": "Aaron May",
+      "imagem": "https://tse1.explicit.bing.net/th/id/OIP.CkoQZOOe1GGIkPrQERY-tQHaFs?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Rapper e produtor, conhecido por seu som melódico e letras pessoais.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Músicas hip-hop com temas de amor, perda e crescimento pessoal.",
+      "musicas": [
+        {
+          "titulo": "I'm Good Luv, Enjoy",
+          "ImagemMusic": "https://tse1.explicit.bing.net/th/id/OIP.fB7gLy__FbgywDQZsUDFuQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/3RKLJPyyMZfwebsePAzqjL?si=e6cc54b9042d47b6",
+          "ano": 2020,
+          "genero": "Hip-Hop",
+          "popularidade": 88
+        },
+        {
+          "titulo": "Let Go",
+          "ImagemMusic": "https://i.scdn.co/image/ab67616d0000b27353c7a0c956286b6a39185af4",
+          "link": "https://open.spotify.com/intl-pt/track/7cLnbmx7ZUWAwyocrKz3wL?si=85c12a496fe346dc",
+          "ano": 2021,
+          "genero": "Hip-Hop",
+          "popularidade": 86
+        },
+        {
+          "titulo": "Ride",
+          "ImagemMusic": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/99/72/4e/99724e78-ebe7-d1c2-e5ae-371adfaf32ec/56461.jpg/1200x1200bf-60.jpg",
+          "link": "https://open.spotify.com/intl-pt/track/4QEks3yeZVdjNV1zTqxp1F?si=5c23e1e61ece4e08",
+          "ano": 2022,
+          "genero": "Hip-Hop",
+          "popularidade": 84
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "nome": "Justin Timberlake",
+      "imagem": "https://br.web.img3.acsta.net/pictures/16/05/12/10/21/490556.jpg",
+      "descricao": "Cantor, ator e produtor americano, ex-membro do NSYNC, conhecido por hits pop.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Músicas pop e R&B com temas de amor, dança e entretenimento.",
+      "musicas": [
+        {
+          "titulo": "My Love",
+          "ImagemMusic": "https://th.bing.com/th/id/R.a2e32d6b79d0a3ff301a846149c11970?rik=sC4gqVeEvLbWVg&riu=http%3a%2f%2fdaily-beat.com%2fwp-content%2fuploads%2f2013%2f01%2fNPAJTMyLoveCoverArtwork.jpeg&ehk=YJeVH0Vy8JH%2b2Ve7QgPcFxufKaTJ6gctjtZF9l7AIDA%3d&risl=&pid=ImgRaw&r=0",
+          "link": "https://open.spotify.com/intl-pt/track/4NeOWqHmlrGRuBvsLJC9rL?si=8353e22eb50741b3",
+          "ano": 2006,
+          "genero": "Pop/R&B",
+          "popularidade": 94
+        },
+        {
+          "titulo": "Summer Love",
+          "ImagemMusic": "https://images.genius.com/a6ddf502b769ca22fe31380babefe479.1000x1000x1.png",
+          "link": "https://open.spotify.com/intl-pt/track/1MBM7CyZbwJpVbbZJnHHRg?si=399b1899fa5f47aa",
+          "ano": 2007,
+          "genero": "Pop/R&B",
+          "popularidade": 90
+        },
+        {
+          "titulo": "SexyBack",
+          "ImagemMusic": "https://images.genius.com/fbe3609fcaf38c55135c7837c21baa83.1000x1000x1.jpg",
+          "link": "https://open.spotify.com/intl-pt/track/0O45fw2L5vsWpdsOdXwNAR?si=5ad23ebaa77d4988",
+          "ano": 2006,
+          "genero": "Pop/R&B",
+          "popularidade": 96
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "nome": "Eminem",
+      "imagem": "https://th.bing.com/th/id/R.d919b7b3ee0ee538d27d2f8a3d8ab617?rik=MbRzQxd70PaPOw&pid=ImgRaw&r=0",
+      "descricao": "Rapper americano, considerado um dos maiores de todos os tempos, conhecido por suas letras rápidas e controversas.",
+      "paisOrigem": "Estados Unidos",
+      "conteudo": "Músicas hip-hop com temas de raiva, sociedade, vícios e autorreflexão.",
+      "musicas": [
+        {
+          "titulo": "Superman",
+          "ImagemMusic": "https://i.ytimg.com/vi/WnYaekt0IgU/maxresdefault.jpg",
+          "link": "https://open.spotify.com/intl-pt/track/4woTEX1wYOTGDqNXuavlRC?si=c0a5191025b34eb2",
+          "ano": 2006,
+          "genero": "Hip-Hop",
+          "popularidade": 100
+        },
+        {
+          "titulo": "Mokingbird",
+          "ImagemMusic": "https://tse1.mm.bing.net/th/id/OIP._lPNbLDD9V5xXvL9C-7djwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/7lQ8MOhq6IN2w8EYcFNSUk?si=6137c234c14a41bd",
+          "ano": 2000,
+          "genero": "Hip-Hop",
+          "popularidade": 99
+        },
+        {
+          "titulo": "Without Me",
+          "ImagemMusic": "https://th.bing.com/th/id/R.2a694f4b477cb21bf2c43d1523c7e38c?rik=xvF05ySJ6u%2fpcQ&riu=http%3a%2f%2fimages.genius.com%2fc59aff8524936b8b0c1881299884d232.606x600x1.jpg&ehk=ci0hQjBIRxmazTuQLCoWVxkjAQ8U2%2b7%2fIrLuSqFuzMw%3d&risl=&pid=ImgRaw&r=0",
+          "link": "https://open.spotify.com/intl-pt/track/561jH07mF1jHuk7KlaeF0s?si=92d45e07a9e743a9",
+          "ano": 2002,
+          "genero": "Hip-Hop",
+          "popularidade": 96
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "nome": "Hans Zimmer",
+      "imagem": "https://th.bing.com/th/id/R.3bfd08eb0c1036378e8a3e77189d016b?rik=ktOpJjoyHRV1Ag&pid=ImgRaw&r=0",
+      "descricao": "Hans Zimmer é um renomado compositor e produtor musical alemão, conhecido mundialmente por suas trilhas sonoras cinematográficas que misturam música eletrônica com arranjos orquestrais..",
+      "paisOrigem": "Alemanha",
+      "conteudo": "trilhas que exploram sentimentos como amor, perda, coragem, esperança e transcendência. Por exemplo, Time.",
+      "musicas": [
+        {
+          "titulo": "CornField Chase",
+          "ImagemMusic": "https://tse2.mm.bing.net/th/id/OIP.tEtMfFjLXZLJsu17GDnTsAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/6pWgRkpqVfxnj3WuIcJ7WP?si=c7e449de4b324415",
+          "ano": 2016,
+          "genero": "Instrumental cinematográfica",
+          "popularidade": 100
+        },
+        {
+          "titulo": "F1",
+          "ImagemMusic": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/35/33/c6353341-30ab-16f9-84de-9ec481f1b04b/075679607966.jpg/1200x630bb.webp",
+          "link": "https://open.spotify.com/intl-pt/track/5UeIwcUIKTVPqBnuXnhmBD?si=91af9d00148e4396",
+          "ano": 2025,
+          "genero": "Instrumental cinematográfica",
+          "popularidade": 96
+        },
+        {
+          "titulo": " He's a Pirate",
+          "ImagemMusic": "https://tse3.mm.bing.net/th/id/OIP.csMPOHXUwv8xswXWh12sjwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "link": "https://open.spotify.com/intl-pt/track/3q309qYANeXY2OvmoqqGPm?si=82008c1aa8ea4491",
+          "ano": 2003,
+          "genero": "Instrumental cinematográfica",
+          "popularidade": 99
+        }
+      ]
+    }
+  ],
+  "eventos": [
+    {
+      "id": "1",
+      "title": "Reunião de Planejamento",
+      "start": "2025-05-20T10:00:00",
+      "end": "2025-05-20T12:00:00",
+      "description": "Reunião para planejar as atividades do projeto",
+      "color": "aqua"
+    }
+  ]
+}

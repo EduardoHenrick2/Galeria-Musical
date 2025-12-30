@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎵  Adicionar Artista</title>
+    <link rel="icon" href="assets/img/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        .form-container input[type="url"] {
+            width: 100%;
+            padding: 10px;
+            border-radius: 4px;
+            border: 1px solid #888;
+            background-color: #f0f0f0;
+            color: #333;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+
+        .musica-item-wrapper {
+            grid-column: 1 / -1; 
+            background-color: #5a5a5a;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #777;
+        }
+
+        .titulo-secao {
+            grid-column: 1 / -1;
+            color: #fff;
+            margin-top: 20px;
+            border-bottom: 1px solid #777;
+            padding-bottom: 10px;
+        }
+
+
+        .btn-acao-group {
+            grid-column: 1 / -1;
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .btn-cancelar {
+            background-color: #c40233;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            width: 100%; 
+        }
+        
+        .btn-cancelar:hover {
+            background-color: #e04e6e;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+
+        if (!sessionStorage.getItem('usuarioCorrente')) {
+            window.location.href = 'login.html';
+        }
+    </script>
+    
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <i class="bi bi-music-note-beamed"></i> Galeria Sonora
+            </a>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="bi bi-house-door"></i> Home</a></li>
+                <li><a href="favoritos.html"><i class="bi bi-heart-fill"></i> Favoritos</a></li>
+                <li><a href="adicionar-artista.html" class="active"><i class="bi bi-plus-circle"></i> Adicionar Artista</a></li>
+                <li><a href="#" id="link-logout"><i class="bi bi-box-arrow-right"></i> Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2 style="text-align: center; margin-bottom: 30px;"><i class="bi bi-music-note-beamed"></i> Adicionar Novo Artista</h2>
+
+        <div id="alertBox" style="margin: 0 40px; padding: 15px; border-radius: 5px; display: none; margin-bottom: 20px; color: #fff; font-weight: bold;"></div>
+
+        <div class="form-container">
+            <form id="form-adicionar-artista-completo">
+                
+                <div>
+                    <label style="display:block; margin-bottom:5px; color:#fff;">Nome do Artista *</label>
+                    <input type="text" id="form-nome" placeholder="Ex: Taylor Swift" required>
+                </div>
+
+                <div>
+                    <label style="display:block; margin-bottom:5px; color:#fff;">País de Origem *</label>
+                    <input type="text" id="form-pais" placeholder="Ex: Estados Unidos" required>
+                </div>
+
+                <div>
+                    <label style="display:block; margin-bottom:5px; color:#fff;">URL da Imagem *</label>
+                    <input type="url" id="form-imagem" placeholder="https://exemplo.com/imagem.jpg" required>
+                </div>
+                
+                 <div>
+                     </div>
+
+                <div>
+                    <label style="display:block; margin-bottom:5px; color:#fff;">Descrição Curta (Max 200 chars) *</label>
+                    <textarea id="form-descricao" rows="2" placeholder="Breve descrição sobre o artista..." required></textarea>
+                </div>
+
+                <div>
+                    <label style="display:block; margin-bottom:5px; color:#fff;">Biografia Completa</label>
+                    <textarea id="form-conteudo" rows="5" placeholder="História, influências, prêmios, etc..."></textarea>
+                </div>
+
+                <h3 class="titulo-secao"><i class="bi bi-music-note-list"></i> Músicas (Opcional)</h3>
+                
+                <div id="musicas-container" style="grid-column: 1 / -1;">
+                    </div>
+
+                <button type="button" id="btn-adicionar-musica" style="background-color: #5d8aa8; color: white; margin-bottom: 15px;">
+                    <i class="bi bi-plus-circle"></i> Adicionar Campo de Música
+                </button>
+
+                <div class="btn-acao-group">
+                    <button type="submit">
+                        <i class="bi bi-check-circle"></i> Salvar Artista
+                    </button>
+                    
+                    <a href="index.html" class="btn-cancelar">
+                        <i class="bi bi-arrow-left"></i> Cancelar
+                    </a>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Galeria Sonora. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="assets/scripts/app.js"></script>
+    <script>
+        let contadorMusicas = 0;
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const linkLogout = document.getElementById('link-logout');
+            if (linkLogout) {
+                linkLogout.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    logoutUser(); 
+                });
+            }
+        });
+
+
+        document.getElementById('btn-adicionar-musica').addEventListener('click', () => {
+            contadorMusicas++;
+            const musicaDiv = document.createElement('div');
+            
+           
+            musicaDiv.className = 'musica-item-wrapper'; 
+            musicaDiv.dataset.index = contadorMusicas;
+            
+            
+            musicaDiv.innerHTML = `
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <h6 style="margin:0; color: #fff;">Música #${contadorMusicas}</h6>
+                    <button type="button" class="btn-remover-musica" style="background: #c40233; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; width: auto;">
+                        <i class="bi bi-trash"></i>
+                    </button>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                    <input type="text" class="musica-titulo" placeholder="Título da música" required style="width: 100%; padding: 8px;">
+                    <input type="url" class="musica-link" placeholder="Link Spotify/YouTube" style="width: 100%; padding: 8px;">
+                    
+                    <input type="number" class="musica-ano" placeholder="Ano" min="1900" max="2100" style="width: 100%; padding: 8px;">
+                    <input type="text" class="musica-genero" placeholder="Gênero" style="width: 100%; padding: 8px;">
+                    
+                    <input type="number" class="musica-popularidade" placeholder="Popularidade (0-100)" min="0" max="100" style="width: 100%; padding: 8px;">
+                    <input type="url" class="musica-imagem" placeholder="URL da Capa (Single)" style="width: 100%; padding: 8px;">
+                </div>
+            `;
+            document.getElementById('musicas-container').appendChild(musicaDiv);
+
+           
+            musicaDiv.querySelector('.btn-remover-musica').addEventListener('click', function() {
+                musicaDiv.remove();
+            });
+        });
+
+     
+        document.getElementById('form-adicionar-artista-completo').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const btnSubmit = e.target.querySelector('button[type="submit"]');
+            
+           
+            const nome = document.getElementById('form-nome').value.trim();
+            const imagem = document.getElementById('form-imagem').value.trim();
+            const paisOrigem = document.getElementById('form-pais').value.trim();
+            const descricao = document.getElementById('form-descricao').value.trim();
+            const conteudo = document.getElementById('form-conteudo').value.trim() || 'Biografia a ser adicionada.';
+
+           
+            if (descricao.length > 200) {
+                mostrarAlerta('A descrição deve ter no máximo 200 caracteres!', 'danger');
+                return;
+            }
+
+            const musicas = [];
+            document.querySelectorAll('.musica-item-wrapper').forEach(item => {
+                const titulo = item.querySelector('.musica-titulo').value.trim();
+                if (titulo) {
+                    musicas.push({
+                        titulo: titulo,
+                        link: item.querySelector('.musica-link').value.trim() || '',
+                        ano: parseInt(item.querySelector('.musica-ano').value) || new Date().getFullYear(),
+                        genero: item.querySelector('.musica-genero').value.trim() || 'Não especificado',
+                        popularidade: parseInt(item.querySelector('.musica-popularidade').value) || 0,
+                        ImagemMusic: item.querySelector('.musica-imagem').value.trim() || imagem
+                    });
+                }
+            });
+
+ 
+            const novoArtista = {
+                nome,
+                imagem,
+                paisOrigem,
+                descricao,
+                conteudo,
+                musicas
+            };
+
+            btnSubmit.disabled = true;
+            const textoOriginal = btnSubmit.innerHTML;
+            btnSubmit.innerHTML = 'Salvando...';
+
+            try {
+      
+                const resposta = await fetch('http://localhost:3000/artistas', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(novoArtista),
+                });
+
+                if (!resposta.ok) throw new Error('Falha ao criar artista');
+
+                mostrarAlerta('Artista criado com sucesso!', 'success');
+                
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 2000);
+
+            } catch (erro) {
+                console.error("Erro ao criar artista:", erro);
+                mostrarAlerta('Erro ao criar artista. Verifique se o servidor JSON Server está rodando.', 'danger');
+                btnSubmit.disabled = false;
+                btnSubmit.innerHTML = textoOriginal;
+            }
+        });
+
+        function mostrarAlerta(mensagem, tipo) {
+            const alertBox = document.getElementById('alertBox');
+            let corFundo = tipo === 'success' ? '#28a745' : '#dc3545';
+            
+            alertBox.style.backgroundColor = corFundo;
+            alertBox.textContent = mensagem;
+            alertBox.style.display = 'block';
+            
+            setTimeout(() => {
+                alertBox.style.display = 'none';
+            }, 5000);
+        }
+    </script>
+</body>
+</html>

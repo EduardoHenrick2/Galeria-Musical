@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎵 Galeria Sonora</title>
+    <link rel="icon" href="assets/img/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/main.min.css' rel='stylesheet' />
+</head>
+
+<body>
+
+        <script>
+        if (!sessionStorage.getItem('usuarioCorrente')) {
+            window.location.href = 'login.html';
+        }
+    </script>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <i class="bi bi-music-note-beamed"></i> Galeria Sonora
+            </a>
+        </div>
+
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Buscar artista...">
+            <button id="search-button"><i class="bi bi-search"></i></button>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="bi bi-house-door"></i> Home</a></li>
+                <li class="user-link"><a href="favoritos.html"><i class="bi bi-heart-fill"></i> Favoritos</a></li>
+                <li class="user-link"><a href="adicionar-artista.html"><i class="bi bi-plus-circle"></i> Adicionar
+                        Artista</a></li>
+                <li class="user-link"><a href="#" id="link-logout"><i class="bi bi-box-arrow-right"></i> Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="destaques">
+        <h2>Artistas em Destaque </h2>
+        <div class="carrossel-container">
+            <div class="carrossel-item">
+
+            </div>
+            <div class="carrossel-navegacao">
+
+            </div>
+        </div>
+    </section>
+
+    <section class="calendario-eventos">
+        <h1>Calendário de Eventos</h1>
+        <div id="calendar"></div>
+    </section>
+
+    <section class="artistas">
+        <h2>Todos os Artistas</h2>
+
+        <div id="artistas" class="cards-grid">
+        </div>
+    </section>
+
+    <section class="informacoes-aluno">
+        <h2>Informações do Autor</h2>
+        <div class="conteudo-aluno">
+            <div class="sobre">
+                <h3>Sobre</h3>
+                <p>Meu nome é Eduardo Lopes, sou estudante do curso de Análise e Desenvolvimento de Sistemas e estou
+                    desenvolvendo este site como parte de um projeto acadêmico.</p>
+                <p>O objetivo deste site é criar uma galeria sonora que destaque meus artistas musicais favoritos,
+                    proporcionando aos usuários uma experiência interativa e informativa.</p>
+            </div>
+            <div class="autoria">
+                <h3>Autoria</h3>
+                <p><strong>Aluno:</strong> Eduardo Henrick Souza Lopes</p>
+                <p><strong>Curso:</strong> Análise e Desenvolvimento de Sistemas </p>
+                <p><strong>Turma:</strong> Noite</p>
+                <h4>Redes Sociais:</h4>
+                <div class="redes-sociais">
+                    <a href="https://www.instagram.com/eduardo_henrick12/" target="_blank"><img src="https://imagepng.org/wp-content/uploads/2017/08/instagram-icone-icon-1.png"
+                            alt="Instagram"></a>
+                    <a href="https://github.com/Eduardoherick" target="_blank"><img src="https://th.bing.com/th/id/OIP.eoZPB2gfGH-1ckaL_JSZdwHaHg?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+                            alt="GitHub"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Galeria Sonora. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="assets/scripts/app.js"></script>
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js'></script>
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/locales-all.global.min.js'></script>
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const linkLogout = document.getElementById('link-logout');
+            if (linkLogout) {
+                linkLogout.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    logoutUser();
+                });
+            }
+
+            // Implementa busca
+            implementarBusca();
+        });
+    </script>
+</body>
+
+</html>

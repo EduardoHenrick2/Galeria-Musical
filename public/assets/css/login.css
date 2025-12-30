@@ -1,0 +1,116 @@
+/* =========================================
+   ESTILO GERAL (Fundo e Centralização)
+   ========================================= */
+body {
+    /* Fundo Escuro (Dark Mode) */
+    background: #2E2E2E; 
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 15px;
+}
+
+/* =========================================
+   CARTÃO DE LOGIN / CADASTRO
+   ========================================= */
+.login-card, .card-cadastro {
+    background: rgba(255, 255, 255, 0.98);
+    width: 100%;
+    max-width: 420px;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: none;
+}
+
+.login-header h3, .text-center h3 {
+    color: #4a4a4a;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+/* =========================================
+   INPUTS (Campos de Texto)
+   ========================================= */
+.form-control:focus {
+    box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.25);
+    border-color: #764ba2;
+    z-index: 1;
+}
+
+.input-group-text {
+    background-color: #fff;
+    border-color: #dee2e6;
+    color: #6c757d;
+}
+
+/* Lógica para unir ícones e inputs */
+.input-group .input-group-text:first-child { border-right: none; }
+.input-group .form-control { border-left: none; }
+.input-group .form-control:not(:last-child) { border-right: none; }
+.input-group .input-group-text:last-child { border-left: none; background-color: #fff; }
+
+/* =========================================
+   BOTÕES (CORRIGIDO PARA SEREM IGUAIS)
+   ========================================= */
+
+/* AQUI ESTÁ A MUDANÇA: Aplica a cor roxa para Primary e Success */
+.btn-primary, .btn-success {
+    background-color: #764ba2; /* Roxo Principal */
+    border-color: #764ba2;
+    color: white;
+    padding: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+/* Efeito ao passar o mouse (Hover) */
+.btn-primary:hover, .btn-success:hover {
+    background-color: #5b3a7d; /* Roxo mais escuro */
+    border-color: #5b3a7d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(118, 75, 162, 0.3);
+}
+
+/* Efeito ao clicar */
+.btn-primary:active, .btn-success:active {
+    transform: translateY(0);
+    background-color: #4a2e66;
+    border-color: #4a2e66;
+}
+
+/* Botão "Voltar" (Cinza/Transparente) */
+.btn-outline-secondary {
+    padding: 12px;
+    font-weight: 600;
+    border-color: #dee2e6;
+    color: #6c757d;
+}
+.btn-outline-secondary:hover {
+    background-color: #f8f9fa;
+    color: #4a4a4a;
+}
+
+/* =========================================
+   TEXTOS AUXILIARES
+   ========================================= */
+.feedback-senha {
+    font-size: 0.85rem;
+    margin-top: 5px;
+    font-weight: bold;
+    min-height: 20px;
+    display: block;
+}
+
+a.text-primary {
+    color: #764ba2 !important;
+    transition: color 0.3s;
+}
+a.text-primary:hover {
+    color: #5b3a7d !important;
+    text-decoration: underline !important;
+}

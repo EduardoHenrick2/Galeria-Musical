@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artista</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+</head>
+
+<body>
+
+    <script>
+        if (!sessionStorage.getItem('usuarioCorrente')) {
+            window.location.href = 'login.html';
+        }
+    </script>
+    <header>
+        <div class="logo"><a href="index.html">🎵 Galeria Sonora</a></div>
+
+    </header>
+
+    <main class="detalhe-container">
+        <div class="detalhe-header">
+            <h1>Sobre o Artista</h1>
+        </div>
+
+        <section id="informacoes-geral">
+        </section>
+
+        <section id="fotos-associadas">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Galeria Sonora. Todos os direitos reservados.</p>
+    </footer>
+
+
+    <script src="assets/scripts/app.js"></script>
+</body>
+
+</html>
